@@ -1,0 +1,22 @@
+{
+    "timestamp": "2025-09-19 08:50:34",
+    "method": "new_claim",
+    "request": {
+        "metadata": {
+            "method": "new_claim"
+        },
+        "data": {
+            "nomor_kartu": "0000668870013",
+            "nomor_sep": "0001R0016120507434",
+            "nomor_rm": "123-45-79",
+            "nama_pasien": "NAMA TEST PASIEN 13",
+            "tgl_lahir": "1992-08-30 00:00:00",
+            "gender": "2"
+        }
+    },
+    "response": {
+        "success": false,
+        "error": "Gagal terhubung ke server E-Klaim: Failed to connect to 10.250.10.102 port 80: Connection refused",
+        "http_code": 0
+    }
+}

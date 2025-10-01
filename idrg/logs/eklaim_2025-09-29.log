@@ -1,0 +1,142 @@
+{
+    "timestamp": "2025-09-29 16:49:35",
+    "method": "new_claim",
+    "request": {
+        "metadata": {
+            "method": "new_claim"
+        },
+        "data": {
+            "nomor_kartu": "0001255892657",
+            "nomor_sep": "124245210114",
+            "nomor_rm": "571317",
+            "nama_pasien": "Budie Santoso",
+            "tgl_lahir": "1980-06-17 09:10:20",
+            "gender": "1"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Duplikasi nomor SEP",
+                "error_no": "E2007"
+            },
+            "duplicate": [
+                {
+                    "nama_pasien": "Budie Samtoso",
+                    "nomor_rm": "571317",
+                    "tgl_masuk": "2025-09-15 09:11:00"
+                }
+            ]
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 16:50:17",
+    "method": "idrg_grouper_reedit",
+    "request": {
+        "metadata": {
+            "method": "idrg_grouper_reedit"
+        },
+        "data": {
+            "nomor_sep": "124245210114"
+        }
+    },
+    "response": {
+        "success": false,
+        "error": "Gagal terhubung ke server E-Klaim: Operation timed out after 30012 milliseconds with 0 bytes received",
+        "http_code": 0
+    }
+}
+{
+    "timestamp": "2025-09-29 16:50:26",
+    "method": "new_claim",
+    "request": {
+        "metadata": {
+            "method": "new_claim"
+        },
+        "data": {
+            "nomor_kartu": "0000668870009",
+            "nomor_sep": "0001R0016120507430",
+            "nomor_rm": "123-45-75",
+            "nama_pasien": "NAMA TEST PASIEN 9",
+            "tgl_lahir": "1955-09-05 00:00:00",
+            "gender": "1"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok"
+            },
+            "response": {
+                "patient_id": 243137,
+                "admission_id": 1,
+                "hospital_admission_id": 2380664
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 16:50:33",
+    "method": "new_claim",
+    "request": {
+        "metadata": {
+            "method": "new_claim"
+        },
+        "data": {
+            "nomor_kartu": "0000668870009",
+            "nomor_sep": "0001R0016120507430",
+            "nomor_rm": "123-45-75",
+            "nama_pasien": "NAMA TEST PASIEN 9",
+            "tgl_lahir": "1955-09-05 00:00:00",
+            "gender": "1"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Duplikasi nomor SEP",
+                "error_no": "E2007"
+            },
+            "duplicate": [
+                {
+                    "nama_pasien": "NAMA TEST PASIEN 9",
+                    "nomor_rm": "123-45-75",
+                    "tgl_masuk": "0000-00-00 00:00:00"
+                }
+            ]
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 17:03:49",
+    "method": "new_claim",
+    "request": {
+        "metadata": {
+            "method": "new_claim"
+        },
+        "data": {
+            "nomor_kartu": "0000668870005",
+            "nomor_sep": "0001R0016120507426",
+            "nomor_rm": "123-45-71",
+            "nama_pasien": "NAMA TEST PASIEN 5",
+            "tgl_lahir": "1995-03-25 00:00:00",
+            "gender": "2"
+        }
+    },
+    "response": {
+        "success": false,
+        "error": "Response tidak valid dari server E-Klaim: Syntax error",
+        "http_code": 200,
+        "raw_response": "----BEGIN ENCRYPTED DATA----\r\naDg6uZHn0nC49G71cy5agAXK4LAjkL3tF1U9qAuB9OHC8t3XZcVK4tsahSDeF2iBvMH5f0Osf\/s1\r\nUHoUFOfwXY3Ibpz8kHIrq1uCMR8nwyBo3JTGYeHTXCaZcGSVNJxT99oCCRDZ98AkXlh3TA6PI10i\r\ngrrr\/MfiF8D6A9IvaAJMmkuClLWTdIrRhJGOcfMKnKMetwTkyE31Ag==\r\n----END ENCRYPTED DATA----\r\n"
+    }
+}

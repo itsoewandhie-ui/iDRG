@@ -1,0 +1,147 @@
+{
+    "timestamp": "2025-09-22 11:08:50",
+    "method": "new_claim",
+    "request": {
+        "metadata": {
+            "method": "new_claim"
+        },
+        "data": {
+            "nomor_kartu": "0001255892657",
+            "nomor_sep": "1301R0111024V006878",
+            "nomor_rm": "571317",
+            "nama_pasien": "BUDIE SANTOSO S.KOM",
+            "tgl_lahir": "1980-06-17 00:00:00",
+            "gender": "1"
+        }
+    },
+    "response": {
+        "success": false,
+        "error": "Response tidak valid dari server E-Klaim: Syntax error",
+        "http_code": 200,
+        "raw_response": "MODE DEBUG IS NOT ALLOWED"
+    }
+}
+{
+    "timestamp": "2025-09-22 11:11:04",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "1301R0111024V006878"
+        },
+        "data": {
+            "nomor_sep": "1301R0111024V006878",
+            "nomor_kartu": "0001255892657",
+            "tgl_masuk": "2025-09-08 08:06:00",
+            "tgl_pulang": "2025-09-08 11:06:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "1",
+            "kelas_rawat": "3",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "123123123123",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "DPJP Tidak Diketahui",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "AP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "75000",
+                "tenaga_ahli": "0",
+                "keperawatan": "0",
+                "penunjang": "0",
+                "radiologi": "250000",
+                "laboratorium": "0",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "55000",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "0",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": false,
+        "error": "Response tidak valid dari server E-Klaim: Syntax error",
+        "http_code": 200,
+        "raw_response": "MODE DEBUG IS NOT ALLOWED"
+    }
+}
+{
+    "timestamp": "2025-09-22 11:11:36",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "1301R0111024V006878"
+        },
+        "data": {
+            "nomor_sep": "1301R0111024V006878",
+            "nomor_kartu": "0001255892657",
+            "tgl_masuk": "2025-09-08 08:06:00",
+            "tgl_pulang": "2025-09-08 11:06:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "1",
+            "kelas_rawat": "3",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "123123123123",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "DPJP Tidak Diketahui",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "AP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "75000",
+                "tenaga_ahli": "0",
+                "keperawatan": "0",
+                "penunjang": "0",
+                "radiologi": "250000",
+                "laboratorium": "0",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "55000",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "0",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": false,
+        "error": "Response tidak valid dari server E-Klaim: Syntax error",
+        "http_code": 200,
+        "raw_response": "MODE DEBUG IS NOT ALLOWED"
+    }
+}

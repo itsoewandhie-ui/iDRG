@@ -1,0 +1,23 @@
+{
+    "timestamp": "2025-09-16 10:27:48",
+    "method": "new_claim",
+    "request": {
+        "metadata": {
+            "method": "new_claim"
+        },
+        "data": {
+            "nomor_kartu": "0000668870013",
+            "nomor_sep": "0001R0016120507434",
+            "nomor_rm": "123-45-79",
+            "nama_pasien": "NAMA TEST PASIEN 13",
+            "tgl_lahir": "1992-08-30 00:00:00",
+            "gender": "2"
+        }
+    },
+    "response": {
+        "success": false,
+        "error": "Response tidak valid dari server E-Klaim: Syntax error",
+        "http_code": 200,
+        "raw_response": "----BEGIN ENCRYPTED DATA----\r\nICPBFgAIZbodG0\/Tf9ZMUxNG\/1Dm99O9IOUZJO7rcSniHceqkO6+Ijm6+KGoGolKzOjafpUWJFD6\r\nGcXekiCFL\/6V7xxRiYZ3Mc8HHQ62PNUzVeZdFom9S3VVJuE0\/nbkC8K3h55Tx7J71Yq03+OtuGGR\r\nJgiVX7VNKHmlekb34aknDIUg\/4iu88KjdGOWzUb9aA+ELNQF21maEA==\r\n----END ENCRYPTED DATA----\r\n"
+    }
+}
