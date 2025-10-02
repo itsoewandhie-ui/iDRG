@@ -1,0 +1,305 @@
+{
+    "timestamp": "2025-09-26 10:06:02",
+    "method": "new_claim",
+    "request": {
+        "metadata": {
+            "method": "new_claim"
+        },
+        "data": {
+            "nomor_kartu": "0001255892657",
+            "nomor_sep": "124245210114",
+            "nomor_rm": "571317",
+            "nama_pasien": "Budie Santoso",
+            "tgl_lahir": "1980-06-17 09:10:20",
+            "gender": "1"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Duplikasi nomor SEP",
+                "error_no": "E2007"
+            },
+            "duplicate": [
+                {
+                    "nama_pasien": "Budie Samtoso",
+                    "nomor_rm": "571317",
+                    "tgl_masuk": "0000-00-00 00:00:00"
+                }
+            ]
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-26 10:06:14",
+    "method": "new_claim",
+    "request": {
+        "metadata": {
+            "method": "new_claim"
+        },
+        "data": {
+            "nomor_kartu": "0000668870013",
+            "nomor_sep": "0001R0016120507434",
+            "nomor_rm": "123-45-79",
+            "nama_pasien": "NAMA TEST PASIEN 13",
+            "tgl_lahir": "1992-08-30 00:00:00",
+            "gender": "2"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok"
+            },
+            "response": {
+                "patient_id": 243135,
+                "admission_id": 1,
+                "hospital_admission_id": 2380653
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-26 10:06:32",
+    "method": "new_claim",
+    "request": {
+        "metadata": {
+            "method": "new_claim"
+        },
+        "data": {
+            "nomor_kartu": "0000668870003",
+            "nomor_sep": "0001R0016120507424",
+            "nomor_rm": "123-45-69",
+            "nama_pasien": "NAMA TEST PASIEN 3",
+            "tgl_lahir": "1970-12-20 00:00:00",
+            "gender": "1"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok"
+            },
+            "response": {
+                "patient_id": 243136,
+                "admission_id": 1,
+                "hospital_admission_id": 2380654
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-26 10:22:55",
+    "method": "new_claim",
+    "request": {
+        "metadata": {
+            "method": "new_claim"
+        },
+        "data": {
+            "nomor_kartu": "0001255892657",
+            "nomor_sep": "124245210114",
+            "nomor_rm": "571317",
+            "nama_pasien": "Budie Santoso",
+            "tgl_lahir": "1980-06-17 09:10:20",
+            "gender": "1"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Duplikasi nomor SEP",
+                "error_no": "E2007"
+            },
+            "duplicate": [
+                {
+                    "nama_pasien": "Budie Samtoso",
+                    "nomor_rm": "571317",
+                    "tgl_masuk": "0000-00-00 00:00:00"
+                }
+            ]
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-26 10:31:18",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "nomor_sep": "124245210114",
+            "nomor_kartu": "0001255892657",
+            "tgl_masuk": "2025-09-15 09:11:00",
+            "tgl_pulang": "2025-09-15 09:11:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "1",
+            "kelas_rawat": "3",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Okky",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "AP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "0",
+                "tenaga_ahli": "0",
+                "keperawatan": "0",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "0",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "0",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Kode tarif invalid",
+                "error_no": "E2014"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-26 10:31:18",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "diagnosa": "A15.4"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "idrg_diagnosa_set"
+            },
+            "data": {
+                "string": "A15.4",
+                "expanded": [
+                    {
+                        "code": "A15.4",
+                        "display": "Tb intrathoracic lymph nodes confirm bact histologically",
+                        "no": "1",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    }
+                ]
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-26 10:31:19",
+    "method": "idrg_procedure_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_procedure_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "procedure": "00.01"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "idrg_procedure_set"
+            },
+            "data": {
+                "string": "00.01",
+                "expanded": [
+                    {
+                        "code": "00.01",
+                        "display": "Therapeutic ultrasound of vessels of head and neck",
+                        "multiplicity": 1,
+                        "no": "1",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    }
+                ]
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-26 10:31:19",
+    "method": "grouper_idrg",
+    "request": {
+        "metadata": {
+            "method": "grouper",
+            "stage": "1",
+            "grouper": "idrg"
+        },
+        "data": {
+            "nomor_sep": "124245210114"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Error: Pasien dengan TB belum ada validasi SITB.",
+                "error_no": "E2063"
+            }
+        },
+        "http_code": 200
+    }
+}

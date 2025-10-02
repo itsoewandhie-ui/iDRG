@@ -1,0 +1,1766 @@
+{
+    "timestamp": "2025-09-29 04:58:26",
+    "method": "idrg_grouper_reedit",
+    "request": {
+        "metadata": {
+            "method": "idrg_grouper_reedit"
+        },
+        "data": {
+            "nomor_sep": "0001R00161202546788"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 04:58:38",
+    "method": "idrg_grouper_reedit",
+    "request": {
+        "metadata": {
+            "method": "idrg_grouper_reedit"
+        },
+        "data": {
+            "nomor_sep": "0001R00161202546788"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 04:58:42",
+    "method": "idrg_to_inacbg_import",
+    "request": {
+        "metadata": {
+            "method": "idrg_to_inacbg_import"
+        },
+        "data": {
+            "nomor_sep": "0001R00161202546788"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 04:59:00",
+    "method": "new_claim",
+    "request": {
+        "metadata": {
+            "method": "new_claim"
+        },
+        "data": {
+            "nomor_kartu": "0001255892657",
+            "nomor_sep": "124245210114",
+            "nomor_rm": "571317",
+            "nama_pasien": "Budie Santoso",
+            "tgl_lahir": "1980-06-17 09:10:20",
+            "gender": "1"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Duplikasi nomor SEP",
+                "error_no": "E2007"
+            },
+            "duplicate": [
+                {
+                    "nama_pasien": "Budie Samtoso",
+                    "nomor_rm": "571317",
+                    "tgl_masuk": "2025-09-15 09:11:00"
+                }
+            ]
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 04:59:11",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "nomor_sep": "124245210114",
+            "nomor_kartu": "0001255892657",
+            "tgl_masuk": "2025-09-15 09:11:00",
+            "tgl_pulang": "2025-09-15 09:11:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "1",
+            "kelas_rawat": "3",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Okky",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "AP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "0",
+                "tenaga_ahli": "0",
+                "keperawatan": "0",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "0",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "0",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Kode tarif invalid",
+                "error_no": "E2014"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 04:59:12",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "diagnosa": "A15.4"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "idrg_diagnosa_set"
+            },
+            "data": {
+                "string": "A15.4",
+                "expanded": [
+                    {
+                        "code": "A15.4",
+                        "display": "Tb intrathoracic lymph nodes confirm bact histologically",
+                        "no": "1",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    }
+                ]
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 04:59:12",
+    "method": "idrg_procedure_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_procedure_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "procedure": "00.01"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "idrg_procedure_set"
+            },
+            "data": {
+                "string": "00.01",
+                "expanded": [
+                    {
+                        "code": "00.01",
+                        "display": "Therapeutic ultrasound of vessels of head and neck",
+                        "multiplicity": 1,
+                        "no": "1",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    }
+                ]
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 04:59:12",
+    "method": "grouper_idrg",
+    "request": {
+        "metadata": {
+            "method": "grouper",
+            "stage": "1",
+            "grouper": "idrg"
+        },
+        "data": {
+            "nomor_sep": "124245210114"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Error: Pasien dengan TB belum ada validasi SITB.",
+                "error_no": "E2063"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 04:59:19",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "nomor_sep": "124245210114",
+            "nomor_kartu": "0001255892657",
+            "tgl_masuk": "2025-09-15 09:11:00",
+            "tgl_pulang": "2025-09-15 09:11:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "1",
+            "kelas_rawat": "3",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Okky",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "AP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "0",
+                "tenaga_ahli": "0",
+                "keperawatan": "0",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "0",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "0",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Kode tarif invalid",
+                "error_no": "E2014"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 04:59:19",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "diagnosa": "A15.4"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "idrg_diagnosa_set"
+            },
+            "data": {
+                "string": "A15.4",
+                "expanded": [
+                    {
+                        "code": "A15.4",
+                        "display": "Tb intrathoracic lymph nodes confirm bact histologically",
+                        "no": "1",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    }
+                ]
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 04:59:20",
+    "method": "idrg_procedure_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_procedure_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "procedure": "00.01"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "idrg_procedure_set"
+            },
+            "data": {
+                "string": "00.01",
+                "expanded": [
+                    {
+                        "code": "00.01",
+                        "display": "Therapeutic ultrasound of vessels of head and neck",
+                        "multiplicity": 1,
+                        "no": "1",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    }
+                ]
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 04:59:20",
+    "method": "grouper_idrg",
+    "request": {
+        "metadata": {
+            "method": "grouper",
+            "stage": "1",
+            "grouper": "idrg"
+        },
+        "data": {
+            "nomor_sep": "124245210114"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Error: Pasien dengan TB belum ada validasi SITB.",
+                "error_no": "E2063"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 04:59:34",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "nomor_sep": "124245210114",
+            "nomor_kartu": "0001255892657",
+            "tgl_masuk": "2025-09-15 09:11:00",
+            "tgl_pulang": "2025-09-15 09:11:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "1",
+            "kelas_rawat": "3",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Okky",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "AP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "0",
+                "tenaga_ahli": "0",
+                "keperawatan": "4540545",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "0",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "0",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Kode tarif invalid",
+                "error_no": "E2014"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 04:59:35",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "diagnosa": "A15.4"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "idrg_diagnosa_set"
+            },
+            "data": {
+                "string": "A15.4",
+                "expanded": [
+                    {
+                        "code": "A15.4",
+                        "display": "Tb intrathoracic lymph nodes confirm bact histologically",
+                        "no": "1",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    }
+                ]
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 04:59:35",
+    "method": "idrg_procedure_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_procedure_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "procedure": "00.01"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "idrg_procedure_set"
+            },
+            "data": {
+                "string": "00.01",
+                "expanded": [
+                    {
+                        "code": "00.01",
+                        "display": "Therapeutic ultrasound of vessels of head and neck",
+                        "multiplicity": 1,
+                        "no": "1",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    }
+                ]
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 04:59:35",
+    "method": "grouper_idrg",
+    "request": {
+        "metadata": {
+            "method": "grouper",
+            "stage": "1",
+            "grouper": "idrg"
+        },
+        "data": {
+            "nomor_sep": "124245210114"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Error: Pasien dengan TB belum ada validasi SITB.",
+                "error_no": "E2063"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 04:59:50",
+    "method": "idrg_grouper_final",
+    "request": {
+        "metadata": {
+            "method": "idrg_grouper_final"
+        },
+        "data": {
+            "nomor_sep": "124245210114"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:00:43",
+    "method": "idrg_to_inacbg_import",
+    "request": {
+        "metadata": {
+            "method": "idrg_to_inacbg_import"
+        },
+        "data": {
+            "nomor_sep": "124245210114"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "idrg_to_inacbg_import"
+            },
+            "data": {
+                "diagnosa": {
+                    "string": "A15.4",
+                    "expanded": [
+                        {
+                            "code": "A15.4",
+                            "display": "Tb intrathoracic lymph nodes confirm bact histologically",
+                            "no": "1",
+                            "validcode": "1",
+                            "metadata": {
+                                "code": "200",
+                                "message": "Ok"
+                            }
+                        }
+                    ]
+                },
+                "procedure": {
+                    "string": "00.01",
+                    "expanded": [
+                        {
+                            "code": "00.01",
+                            "display": "Therapeutic ultrasound of vessels of head and neck",
+                            "no": "1",
+                            "validcode": "1",
+                            "metadata": {
+                                "code": "200",
+                                "message": "Ok"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:01:12",
+    "method": "idrg_to_inacbg_import",
+    "request": {
+        "metadata": {
+            "method": "idrg_to_inacbg_import"
+        },
+        "data": {
+            "nomor_sep": "124245210114"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "idrg_to_inacbg_import"
+            },
+            "data": {
+                "diagnosa": {
+                    "string": "A15.4",
+                    "expanded": [
+                        {
+                            "code": "A15.4",
+                            "display": "Tb intrathoracic lymph nodes confirm bact histologically",
+                            "no": "1",
+                            "validcode": "1",
+                            "metadata": {
+                                "code": "200",
+                                "message": "Ok"
+                            }
+                        }
+                    ]
+                },
+                "procedure": {
+                    "string": "00.01",
+                    "expanded": [
+                        {
+                            "code": "00.01",
+                            "display": "Therapeutic ultrasound of vessels of head and neck",
+                            "no": "1",
+                            "validcode": "1",
+                            "metadata": {
+                                "code": "200",
+                                "message": "Ok"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:01:21",
+    "method": "idrg_to_inacbg_import",
+    "request": {
+        "metadata": {
+            "method": "idrg_to_inacbg_import"
+        },
+        "data": {
+            "nomor_sep": "124245210114"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "idrg_to_inacbg_import"
+            },
+            "data": {
+                "diagnosa": {
+                    "string": "A15.4",
+                    "expanded": [
+                        {
+                            "code": "A15.4",
+                            "display": "Tb intrathoracic lymph nodes confirm bact histologically",
+                            "no": "1",
+                            "validcode": "1",
+                            "metadata": {
+                                "code": "200",
+                                "message": "Ok"
+                            }
+                        }
+                    ]
+                },
+                "procedure": {
+                    "string": "00.01",
+                    "expanded": [
+                        {
+                            "code": "00.01",
+                            "display": "Therapeutic ultrasound of vessels of head and neck",
+                            "no": "1",
+                            "validcode": "1",
+                            "metadata": {
+                                "code": "200",
+                                "message": "Ok"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:03:34",
+    "method": "idrg_grouper_reedit",
+    "request": {
+        "metadata": {
+            "method": "idrg_grouper_reedit"
+        },
+        "data": {
+            "nomor_sep": "124245210114"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:04:15",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "nomor_sep": "124245210114",
+            "nomor_kartu": "0001255892657",
+            "tgl_masuk": "2025-09-15 09:11:00",
+            "tgl_pulang": "2025-09-15 09:11:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "1",
+            "kelas_rawat": "3",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Okky",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "BP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "0",
+                "tenaga_ahli": "0",
+                "keperawatan": "4540545",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "60060606",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "0",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:04:15",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "diagnosa": "A15.4#A15.1"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "idrg_diagnosa_set"
+            },
+            "data": {
+                "string": "A15.4#A15.1",
+                "expanded": [
+                    {
+                        "code": "A15.4",
+                        "display": "Tb intrathoracic lymph nodes confirm bact histologically",
+                        "no": "1",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    },
+                    {
+                        "code": "A15.1",
+                        "display": "Tuberculosis of lung, confirmed by culture only",
+                        "no": "2",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    }
+                ]
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:04:15",
+    "method": "idrg_procedure_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_procedure_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "procedure": "00.01#00.02"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "idrg_procedure_set"
+            },
+            "data": {
+                "string": "00.01#00.02",
+                "expanded": [
+                    {
+                        "code": "00.01",
+                        "display": "Therapeutic ultrasound of vessels of head and neck",
+                        "multiplicity": 1,
+                        "no": "1",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    },
+                    {
+                        "code": "00.02",
+                        "display": "Therapeutic ultrasound of heart",
+                        "multiplicity": 1,
+                        "no": "2",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    }
+                ]
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:04:16",
+    "method": "grouper_idrg",
+    "request": {
+        "metadata": {
+            "method": "grouper",
+            "stage": "1",
+            "grouper": "idrg"
+        },
+        "data": {
+            "nomor_sep": "124245210114"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Error: Pasien dengan TB belum ada validasi SITB.",
+                "error_no": "E2063"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:04:23",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "nomor_sep": "124245210114",
+            "nomor_kartu": "0001255892657",
+            "tgl_masuk": "2025-09-15 09:11:00",
+            "tgl_pulang": "2025-09-15 09:11:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "1",
+            "kelas_rawat": "3",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Okky",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "BP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "0",
+                "tenaga_ahli": "0",
+                "keperawatan": "4540545",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "60060606",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "0",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:04:23",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "diagnosa": "A15.4#A15.1"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "idrg_diagnosa_set"
+            },
+            "data": {
+                "string": "A15.4#A15.1",
+                "expanded": [
+                    {
+                        "code": "A15.4",
+                        "display": "Tb intrathoracic lymph nodes confirm bact histologically",
+                        "no": "1",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    },
+                    {
+                        "code": "A15.1",
+                        "display": "Tuberculosis of lung, confirmed by culture only",
+                        "no": "2",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    }
+                ]
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:04:24",
+    "method": "idrg_procedure_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_procedure_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "procedure": "00.01#00.02"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "idrg_procedure_set"
+            },
+            "data": {
+                "string": "00.01#00.02",
+                "expanded": [
+                    {
+                        "code": "00.01",
+                        "display": "Therapeutic ultrasound of vessels of head and neck",
+                        "multiplicity": 1,
+                        "no": "1",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    },
+                    {
+                        "code": "00.02",
+                        "display": "Therapeutic ultrasound of heart",
+                        "multiplicity": 1,
+                        "no": "2",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    }
+                ]
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:04:24",
+    "method": "grouper_idrg",
+    "request": {
+        "metadata": {
+            "method": "grouper",
+            "stage": "1",
+            "grouper": "idrg"
+        },
+        "data": {
+            "nomor_sep": "124245210114"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Error: Pasien dengan TB belum ada validasi SITB.",
+                "error_no": "E2063"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:05:32",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "nomor_sep": "124245210114",
+            "nomor_kartu": "0001255892657",
+            "tgl_masuk": "2025-09-15 09:11:00",
+            "tgl_pulang": "2025-09-15 09:11:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "1",
+            "kelas_rawat": "3",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Okky",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "BP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "0",
+                "tenaga_ahli": "0",
+                "keperawatan": "4540545",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "60060606",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "0",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "iDRG coding sudah final",
+                "error_no": "E2102"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:05:33",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "diagnosa": "A15.4#A15.1"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "iDRG coding sudah final",
+                "error_no": "E2102"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:05:33",
+    "method": "idrg_procedure_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_procedure_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "procedure": "00.01#00.02"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "iDRG coding sudah final",
+                "error_no": "E2102"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:05:33",
+    "method": "grouper_idrg",
+    "request": {
+        "metadata": {
+            "method": "grouper",
+            "stage": "1",
+            "grouper": "idrg"
+        },
+        "data": {
+            "nomor_sep": "124245210114"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "iDRG coding sudah final",
+                "error_no": "E2102"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:05:41",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "nomor_sep": "124245210114",
+            "nomor_kartu": "0001255892657",
+            "tgl_masuk": "2025-09-15 09:11:00",
+            "tgl_pulang": "2025-09-15 09:11:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "1",
+            "kelas_rawat": "3",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Okky",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "BP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "0",
+                "tenaga_ahli": "0",
+                "keperawatan": "4540545",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "60060606",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "0",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "iDRG coding sudah final",
+                "error_no": "E2102"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:05:41",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "diagnosa": "A15.4#A15.1"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "iDRG coding sudah final",
+                "error_no": "E2102"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:05:42",
+    "method": "idrg_procedure_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_procedure_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "procedure": "00.01#00.02"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "iDRG coding sudah final",
+                "error_no": "E2102"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:05:42",
+    "method": "grouper_idrg",
+    "request": {
+        "metadata": {
+            "method": "grouper",
+            "stage": "1",
+            "grouper": "idrg"
+        },
+        "data": {
+            "nomor_sep": "124245210114"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "iDRG coding sudah final",
+                "error_no": "E2102"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:05:49",
+    "method": "idrg_grouper_final",
+    "request": {
+        "metadata": {
+            "method": "idrg_grouper_final"
+        },
+        "data": {
+            "nomor_sep": "124245210114"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "iDRG coding sudah final",
+                "error_no": "E2102"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:05:53",
+    "method": "idrg_to_inacbg_import",
+    "request": {
+        "metadata": {
+            "method": "idrg_to_inacbg_import"
+        },
+        "data": {
+            "nomor_sep": "124245210114"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "idrg_to_inacbg_import"
+            },
+            "data": {
+                "diagnosa": {
+                    "string": "A15.4#A15.1",
+                    "expanded": [
+                        {
+                            "code": "A15.4",
+                            "display": "Tb intrathoracic lymph nodes confirm bact histologically",
+                            "no": "1",
+                            "validcode": "1",
+                            "metadata": {
+                                "code": "200",
+                                "message": "Ok"
+                            }
+                        },
+                        {
+                            "code": "A15.1",
+                            "display": "Tuberculosis of lung, confirmed by culture only",
+                            "no": "2",
+                            "validcode": "1",
+                            "metadata": {
+                                "code": "200",
+                                "message": "Ok"
+                            }
+                        }
+                    ]
+                },
+                "procedure": {
+                    "string": "00.01#00.02",
+                    "expanded": [
+                        {
+                            "code": "00.01",
+                            "display": "Therapeutic ultrasound of vessels of head and neck",
+                            "no": "1",
+                            "validcode": "1",
+                            "metadata": {
+                                "code": "200",
+                                "message": "Ok"
+                            }
+                        },
+                        {
+                            "code": "00.02",
+                            "display": "Therapeutic ultrasound of heart",
+                            "no": "2",
+                            "validcode": "1",
+                            "metadata": {
+                                "code": "200",
+                                "message": "Ok"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:05:56",
+    "method": "inacbg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "inacbg_diagnosa_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "diagnosa": "A15.4#A15.1"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "inacbg_diagnosa_set"
+            },
+            "data": {
+                "string": "A15.4#A15.1",
+                "expanded": [
+                    {
+                        "code": "A15.4",
+                        "display": "Tb intrathoracic lymph nodes confirm bact histologically",
+                        "no": "1",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    },
+                    {
+                        "code": "A15.1",
+                        "display": "Tuberculosis of lung, confirmed by culture only",
+                        "no": "2",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    }
+                ]
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:05:56",
+    "method": "inacbg_procedure_set",
+    "request": {
+        "metadata": {
+            "method": "inacbg_procedure_set",
+            "nomor_sep": "124245210114"
+        },
+        "data": {
+            "procedure": "00.01#00.02"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "inacbg_procedure_set"
+            },
+            "data": {
+                "string": "00.01#00.02",
+                "expanded": [
+                    {
+                        "code": "00.01",
+                        "display": "Therapeutic ultrasound of vessels of head and neck",
+                        "no": "1",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    },
+                    {
+                        "code": "00.02",
+                        "display": "Therapeutic ultrasound of heart",
+                        "no": "2",
+                        "validcode": "1",
+                        "metadata": {
+                            "code": "200",
+                            "message": "Ok"
+                        }
+                    }
+                ]
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 05:05:56",
+    "method": "grouper_inacbg_stage1",
+    "request": {
+        "metadata": {
+            "method": "grouper",
+            "stage": "1",
+            "grouper": "inacbg"
+        },
+        "data": {
+            "nomor_sep": "124245210114"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Error: Pasien dengan TB belum ada validasi SITB.",
+                "error_no": "E2063"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 11:52:32",
+    "method": "new_claim",
+    "request": {
+        "metadata": {
+            "method": "new_claim"
+        },
+        "data": {
+            "nomor_kartu": "0000668870009",
+            "nomor_sep": "0001R0016120507430",
+            "nomor_rm": "123-45-75",
+            "nama_pasien": "NAMA TEST PASIEN 9",
+            "tgl_lahir": "1955-09-05 00:00:00",
+            "gender": "1"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Duplikasi nomor SEP",
+                "error_no": "E2007"
+            },
+            "duplicate": [
+                {
+                    "nama_pasien": "NAMA TEST PASIEN 9",
+                    "nomor_rm": "123-45-75",
+                    "tgl_masuk": "0000-00-00 00:00:00"
+                }
+            ]
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-29 11:59:04",
+    "method": "new_claim",
+    "request": {
+        "metadata": {
+            "method": "new_claim"
+        },
+        "data": {
+            "nomor_kartu": "0000668870009",
+            "nomor_sep": "0001R0016120507430",
+            "nomor_rm": "123-45-75",
+            "nama_pasien": "NAMA TEST PASIEN 9",
+            "tgl_lahir": "1955-09-05 00:00:00",
+            "gender": "1"
+        }
+    },
+    "response": {
+        "success": false,
+        "error": "Gagal terhubung ke server E-Klaim: Recv failure: Connection was reset",
+        "http_code": 0
+    }
+}

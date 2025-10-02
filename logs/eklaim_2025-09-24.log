@@ -1,0 +1,1330 @@
+{
+    "timestamp": "2025-09-24 03:28:43",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "nomor_sep": "0001R0016120507433",
+            "nomor_kartu": "0000668870012",
+            "tgl_masuk": "2024-01-26 19:00:00",
+            "tgl_pulang": "2024-01-26 19:00:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "2",
+            "kelas_rawat": "1",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Bambang Endo",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "AP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "300000",
+                "tenaga_ahli": "500000",
+                "keperawatan": "0",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "0",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "400000",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:28:44",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "diagnosa": "00.01"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:44:55",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "nomor_sep": "0001R0016120507433",
+            "nomor_kartu": "0000668870012",
+            "tgl_masuk": "2024-01-26 19:00:00",
+            "tgl_pulang": "2024-01-26 19:00:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "2",
+            "kelas_rawat": "1",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Bambang Endo",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "AP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "300000",
+                "tenaga_ahli": "500000",
+                "keperawatan": "0",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "0",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "400000",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:44:55",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "diagnosa": "00.01"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:45:13",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "nomor_sep": "0001R0016120507433",
+            "nomor_kartu": "0000668870012",
+            "tgl_masuk": "2024-01-26 19:00:00",
+            "tgl_pulang": "2024-01-26 19:00:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "2",
+            "kelas_rawat": "1",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Bambang Endo",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "AP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "300000",
+                "tenaga_ahli": "500000",
+                "keperawatan": "0",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "0",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "400000",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:45:13",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "diagnosa": "00.01"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:45:22",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "nomor_sep": "0001R0016120507433",
+            "nomor_kartu": "0000668870012",
+            "tgl_masuk": "2024-01-26 19:00:00",
+            "tgl_pulang": "2024-01-26 19:00:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "2",
+            "kelas_rawat": "1",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Bambang Endo",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "AP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "300000",
+                "tenaga_ahli": "500000",
+                "keperawatan": "0",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "0",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "400000",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:45:22",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "diagnosa": "00.01"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:45:37",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "nomor_sep": "0001R0016120507433",
+            "nomor_kartu": "0000668870012",
+            "tgl_masuk": "2024-01-26 19:00:00",
+            "tgl_pulang": "2024-01-26 19:00:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "2",
+            "kelas_rawat": "1",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Bambang Endo",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "AP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "300000",
+                "tenaga_ahli": "500000",
+                "keperawatan": "0",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "0",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "400000",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:45:38",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "diagnosa": "00.01"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:45:51",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "nomor_sep": "0001R0016120507433",
+            "nomor_kartu": "0000668870012",
+            "tgl_masuk": "2024-01-26 19:00:00",
+            "tgl_pulang": "2024-01-26 19:00:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "2",
+            "kelas_rawat": "1",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Bambang Endo",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "AP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "300000",
+                "tenaga_ahli": "500000",
+                "keperawatan": "0",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "0",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "400000",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:45:51",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "diagnosa": "00.01"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:45:51",
+    "method": "idrg_procedure_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_procedure_set",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "procedure": "#"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:45:52",
+    "method": "grouper_idrg",
+    "request": {
+        "metadata": {
+            "method": "grouper",
+            "stage": "1",
+            "grouper": "idrg"
+        },
+        "data": {
+            "nomor_sep": "0001R0016120507433"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:46:29",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "nomor_sep": "0001R0016120507433",
+            "nomor_kartu": "0000668870012",
+            "tgl_masuk": "2024-01-26 19:00:00",
+            "tgl_pulang": "2024-01-26 19:00:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "2",
+            "kelas_rawat": "1",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Bambang Endo",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "AP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "300000",
+                "tenaga_ahli": "500000",
+                "keperawatan": "0",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "0",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "400000",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:46:29",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "diagnosa": "00.01"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:46:29",
+    "method": "idrg_procedure_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_procedure_set",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "procedure": "00.01"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:46:29",
+    "method": "grouper_idrg",
+    "request": {
+        "metadata": {
+            "method": "grouper",
+            "stage": "1",
+            "grouper": "idrg"
+        },
+        "data": {
+            "nomor_sep": "0001R0016120507433"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:46:41",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "nomor_sep": "0001R0016120507433",
+            "nomor_kartu": "0000668870012",
+            "tgl_masuk": "2024-01-26 19:00:00",
+            "tgl_pulang": "2024-01-26 19:00:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "2",
+            "kelas_rawat": "1",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Bambang Endo",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "AP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "300000",
+                "tenaga_ahli": "500000",
+                "keperawatan": "0",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "0",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "400000",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:46:41",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "diagnosa": "00.01"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:46:41",
+    "method": "idrg_procedure_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_procedure_set",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "procedure": "00.01#00.02"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:46:41",
+    "method": "grouper_idrg",
+    "request": {
+        "metadata": {
+            "method": "grouper",
+            "stage": "1",
+            "grouper": "idrg"
+        },
+        "data": {
+            "nomor_sep": "0001R0016120507433"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:47:04",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "nomor_sep": "0001R0016120507433",
+            "nomor_kartu": "0000668870012",
+            "tgl_masuk": "2024-01-26 19:00:00",
+            "tgl_pulang": "2024-01-26 19:00:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "2",
+            "kelas_rawat": "1",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Bambang Endo",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "AP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "300000",
+                "tenaga_ahli": "500000",
+                "keperawatan": "0",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "0",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "400000",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:47:04",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "diagnosa": "00.01#00.09"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:47:05",
+    "method": "idrg_procedure_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_procedure_set",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "procedure": "00.01#00.02"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:47:05",
+    "method": "grouper_idrg",
+    "request": {
+        "metadata": {
+            "method": "grouper",
+            "stage": "1",
+            "grouper": "idrg"
+        },
+        "data": {
+            "nomor_sep": "0001R0016120507433"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:49:00",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "nomor_sep": "0001R0016120507433",
+            "nomor_kartu": "0000668870012",
+            "tgl_masuk": "2024-01-26 19:00:00",
+            "tgl_pulang": "2024-01-26 19:00:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "2",
+            "kelas_rawat": "1",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Bambang Endo",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "AP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "300000",
+                "tenaga_ahli": "500000",
+                "keperawatan": "0",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "0",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "400000",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:49:01",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "diagnosa": "D29.7#K25.9"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:49:01",
+    "method": "idrg_procedure_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_procedure_set",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "procedure": "45.13"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:49:01",
+    "method": "grouper_idrg",
+    "request": {
+        "metadata": {
+            "method": "grouper",
+            "stage": "1",
+            "grouper": "idrg"
+        },
+        "data": {
+            "nomor_sep": "0001R0016120507433"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:49:21",
+    "method": "set_claim_data",
+    "request": {
+        "metadata": {
+            "method": "set_claim_data",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "nomor_sep": "0001R0016120507433",
+            "nomor_kartu": "0000668870012",
+            "tgl_masuk": "2024-01-26 19:00:00",
+            "tgl_pulang": "2024-01-26 19:00:00",
+            "cara_masuk": "gp",
+            "jenis_rawat": "2",
+            "kelas_rawat": "1",
+            "discharge_status": "1",
+            "adl_sub_acute": "0",
+            "adl_chronic": "0",
+            "icu_indikator": "0",
+            "icu_los": "0",
+            "upgrade_class_ind": "0",
+            "add_payment_pct": "0",
+            "birth_weight": "0",
+            "sistole": "110",
+            "diastole": "60",
+            "coder_nik": "3515132009900004",
+            "payor_id": "3",
+            "payor_cd": "JKN",
+            "nama_dokter": "Dr. Bambang Endo",
+            "tarif_poli_eks": "0",
+            "kode_tarif": "AP",
+            "cob_cd": "#",
+            "tarif_rs": {
+                "prosedur_non_bedah": "0",
+                "prosedur_bedah": "0",
+                "konsultasi": "300000",
+                "tenaga_ahli": "500000",
+                "keperawatan": "0",
+                "penunjang": "0",
+                "radiologi": "0",
+                "laboratorium": "0",
+                "pelayanan_darah": "0",
+                "rehabilitasi": "0",
+                "kamar": "0",
+                "rawat_intensif": "0",
+                "obat": "0",
+                "obat_kronis": "0",
+                "obat_kemoterapi": "0",
+                "alkes": "0",
+                "bmhp": "400000",
+                "sewa_alat": "0"
+            }
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:49:21",
+    "method": "idrg_diagnosa_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_diagnosa_set",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "diagnosa": "D29.7#K25.9"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:49:21",
+    "method": "idrg_procedure_set",
+    "request": {
+        "metadata": {
+            "method": "idrg_procedure_set",
+            "nomor_sep": "0001R0016120507433"
+        },
+        "data": {
+            "procedure": "45.13"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:49:22",
+    "method": "grouper_idrg",
+    "request": {
+        "metadata": {
+            "method": "grouper",
+            "stage": "1",
+            "grouper": "idrg"
+        },
+        "data": {
+            "nomor_sep": "0001R0016120507433"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Nomor SEP tidak ditemukan",
+                "error_no": "E2004"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-24 03:52:49",
+    "method": "new_claim",
+    "request": {
+        "metadata": {
+            "method": "new_claim"
+        },
+        "data": {
+            "nomor_kartu": "0000668870020",
+            "nomor_sep": "0001R0016120507441",
+            "nomor_rm": "123-45-86",
+            "nama_pasien": "NAMA TEST PASIEN 20",
+            "tgl_lahir": "1985-04-07 00:00:00",
+            "gender": "2"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Duplikasi nomor SEP",
+                "error_no": "E2007"
+            },
+            "duplicate": [
+                {
+                    "nama_pasien": "NAMA TEST PASIEN 20",
+                    "nomor_rm": "123-45-86",
+                    "tgl_masuk": "0000-00-00 00:00:00"
+                }
+            ]
+        },
+        "http_code": 200
+    }
+}

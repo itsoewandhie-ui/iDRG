@@ -1,0 +1,90 @@
+{
+    "timestamp": "2025-09-25 03:39:25",
+    "method": "new_claim",
+    "request": {
+        "metadata": {
+            "method": "new_claim"
+        },
+        "data": {
+            "nomor_kartu": "0000668870099",
+            "nomor_sep": "0001R00161202546788",
+            "nomor_rm": "675105",
+            "nama_pasien": "Taufan",
+            "tgl_lahir": "1994-01-07 09:40:21",
+            "gender": "1"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 400,
+                "message": "Duplikasi nomor SEP",
+                "error_no": "E2007"
+            },
+            "duplicate": [
+                {
+                    "nama_pasien": "Taufan",
+                    "nomor_rm": "675105",
+                    "tgl_masuk": "0000-00-00 00:00:00"
+                }
+            ]
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-25 03:51:57",
+    "method": "idrg_grouper_final",
+    "request": {
+        "metadata": {
+            "method": "idrg_grouper_final"
+        },
+        "data": {
+            "nomor_sep": "0001R00161202546788"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok"
+            }
+        },
+        "http_code": 200
+    }
+}
+{
+    "timestamp": "2025-09-25 03:52:17",
+    "method": "idrg_to_inacbg_import",
+    "request": {
+        "metadata": {
+            "method": "idrg_to_inacbg_import"
+        },
+        "data": {
+            "nomor_sep": "0001R00161202546788"
+        }
+    },
+    "response": {
+        "success": true,
+        "data": {
+            "metadata": {
+                "code": 200,
+                "message": "Ok",
+                "method": "idrg_to_inacbg_import"
+            },
+            "data": {
+                "diagnosa": {
+                    "string": "",
+                    "expanded": []
+                },
+                "procedure": {
+                    "string": "",
+                    "expanded": []
+                }
+            }
+        },
+        "http_code": 200
+    }
+}
