@@ -283,7 +283,7 @@
         <div class="container">
             <h1 class="mb-0">
                 <i class="fas fa-hospital-alt me-3"></i>
-                IDRG - Sistem Pengelolaan Pasien
+                E-Klaim IDRG - Sistem Pengelolaan Pasien RSUD dr. M. Soewandhie
             </h1>
             <p class="lead mt-3 mb-0">Daftar Pasien Rawat Inap dan Rawat Jalan</p>
         </div>
@@ -293,6 +293,16 @@
         <!-- Tab Navigation -->
         <div class="section-container">
             <ul class="nav nav-tabs" id="patientTabs" role="tablist">
+                
+           <!-- 🔍 Search Bar Pasien -->
+            <div class="d-flex justify-content-end align-items-center mt-3 mb-2" style="position: relative;">
+            <input type="text" id="searchPatient" class="form-control" placeholder="Cari pasien..." style="width: 300px;">
+            <ul id="searchResults" class="list-group position-absolute w-100 shadow-sm" 
+                style="top: 100%; z-index: 1050; display: none; max-height: 250px; overflow-y: auto;"></ul>
+            </div>
+            <!-- 🔍 Search Bar Pasien -->
+             
+
                 <li class="nav-item" role="presentation">
                     <button class="nav-link active" id="inpatient-tab" data-bs-toggle="tab" data-bs-target="#inpatient" type="button" role="tab" aria-controls="inpatient" aria-selected="true">
                         <i class="fas fa-bed text-primary me-2"></i>
@@ -904,6 +914,56 @@
                 $('.alert-warning').fadeOut();
             }, 8000);
         }
+
+
+        // 🔎 Search bar pasien (tanpa ubah fungsi asli)
+$(document).ready(function() {
+  // jalankan fungsi existing
+  loadPatients();
+
+  // Event pencarian
+  $('#searchPatient').on('input', function() {
+    const keyword = $(this).val().toLowerCase().trim();
+    const resultsBox = $('#searchResults');
+    resultsBox.empty();
+
+    if (!keyword) {
+      resultsBox.hide();
+      return;
+    }
+
+    const allPatients = window.currentPatients || [];
+    const filtered = allPatients.filter(p => 
+      p.nama_pasien && p.nama_pasien.toLowerCase().includes(keyword)
+    );
+
+    if (filtered.length === 0) {
+      resultsBox.html('<li class="list-group-item text-muted small">Tidak ada hasil</li>');
+    } else {
+      filtered.slice(0, 10).forEach(p => {
+        resultsBox.append(`
+          <li class="list-group-item list-group-item-action" 
+              style="cursor:pointer;"
+              onclick="viewPatient(${p.id}); $('#searchResults').hide();">
+            <i class="fas fa-user me-2 text-primary"></i>${p.nama_pasien}
+            <small class="text-muted d-block">${p.nomor_sep || '-'}</small>
+          </li>
+        `);
+      });
+    }
+
+    resultsBox.show();
+  });
+
+  // Tutup dropdown saat klik di luar
+  $(document).on('click', function(e) {
+    if (!$(e.target).closest('#searchPatient, #searchResults').length) {
+      $('#searchResults').hide();
+    }
+  });
+});
+// 🔎 Search bar pasien (tanpa ubah fungsi asli)
+
     </script>
 </body>
 </html>
